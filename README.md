@@ -1,83 +1,46 @@
-Hi, I'm Fidha Ayisha 👋
+<div align="center">
+  <img src="./assets/profile-header.svg" alt="Fidha — Computer Science and Backend Engineering" width="100%">
 
-Computer Science Engineering Student | Aspiring Backend Engineer
+  <br>
 
-I'm a Computer Science and Engineering student interested in building software, understanding how systems work and solving problems through code.
+  <a href="https://ayishing.github.io/justaishing/">PORTFOLIO</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ayishing">GITHUB</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ayishaatwork@gmail.com">EMAIL</a>
+</div>
 
-Currently exploring backend development, database design, API development and mobile application development. I enjoy working on projects that involve more than just building interfaces — especially the logic, data and architecture behind them.
+---
 
-🛠️ Tech Stack
+### A little about me
 
-Languages
+Computer Science and Engineering student interested in how software works beneath the surface — from data structures and databases to the systems that connect them.
 
-Python · Java · JavaScript · TypeScript · C · C++ · Kotlin · SQL
+I learn by building, experimenting and understanding the decisions behind the code.
 
-Backend & Databases
+### Areas I’m exploring
 
-Node.js · Express.js · PostgreSQL · MySQL · MongoDB · REST APIs
+- Backend development and API design
+- Database design and data modelling
+- System design and computer networks
+- Algorithms and problem solving
 
-Frontend & Mobile
+### Tools I work with
 
-React · React Native · HTML · CSS · Jetpack Compose
+<p>
+  <img src="https://img.shields.io/badge/Python-841019?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-841019?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-841019?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-841019?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-841019?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/PostgreSQL-841019?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Kotlin-841019?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Git-841019?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-841019?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+</p>
 
-Tools & Platforms
+---
 
-Git · GitHub · Linux · Android Studio · Postman · Docker
-
-🚀 Projects
-
-MyWishlist
-
-React Native · TypeScript · Node.js · Express.js · PostgreSQL
-
-A cross-platform wishlist application focused on product tracking and price comparison.
-
-Developing REST APIs for user authentication and wishlist management.
-
-Designing relational database structures for users, lists and products.
-
-Exploring product data extraction and automated price monitoring.
-
-Planning price-drop notifications and product comparison across e-commerce platforms.
-
-Touch A Pan
-
-Kotlin · Android Studio · PostgreSQL
-
-An Android cooking application designed to simplify recipe management and meal preparation.
-
-Recipe creation, editing and organization.
-
-Multi-dish cooking scheduler based on task dependencies.
-
-Recipe sharing and discovery.
-
-Personalized nutrition tracking.
-
-Passo Group Website
-
-HTML · CSS · JavaScript
-
-Developed a responsive website to showcase company projects and services, with a focus on usability and accessibility.
-
-📚 Currently Learning
-
-Backend architecture and REST API design.
-
-Database design, SQL and query optimization.
-
-Data Structures and Algorithms.
-
-Authentication and application security.
-
-System design and scalable application development.
-
-📫 Connect With Me
-
-GitHub: @ayishing
-
-Portfolio: ayishing.github.io
-
-Email: ayishaatwork@gmail.com
-
-Always learning, building and trying to understand how things work under the hood.
+<div align="center">
+  <sub>Curious about the details. Learning by building.</sub>
+</div>
