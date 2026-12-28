@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./assets/profile-header.svg" width="100%" alt="Fidha Ayisha">
+<img src="./assets/header.svg" width="100%" alt="Fidha Ayisha">
 
 </div>
 
