@@ -1,24 +1,57 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Fidha Ayisha — Software Engineering Student" width="800" />
-  <br/>
-  <a href="https://github.com/YOUR_USERNAME"><img src="./assets/github.svg" width="28" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL"><img src="./assets/email.svg" width="28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://YOUR_PORTFOLIO"><img src="./assets/web.svg" width="28" alt="Portfolio" /></a>
+
+<a href="https://github.com/ayishing"><img src="https://cdn.simpleicons.org/github/841019" width="28" alt="GitHub"></a>
+&nbsp;&nbsp;
+<a href="mailto:ayishaatwork@gmail.com"><img src="https://cdn.simpleicons.org/gmail/841019" width="28" alt="Email"></a>
+&nbsp;&nbsp;
+<a href="https://ayishing.github.io/justaishing/"><img src="https://cdn.simpleicons.org/googlechrome/841019" width="28" alt="Portfolio"></a>
+
+<br><br>
+
+<img src="./assets/profile-header.svg" width="100%" alt="Fidha Ayisha">
+
 </div>
-About me
-Software engineering student interested in building reliable, intuitive software that solves real-world problems. My interests span mobile application development, backend engineering, and open-source software.
-Engineering experience
-- Built cross-platform mobile application features using React Native and TypeScript, including account registration and form validation.
-- Implemented and tested a REST API for user registration using Node.js, Express and PostgreSQL, connecting application workflows to persistent data storage.
-- Applied relational database design to model users, lists and items through structured relationships.
-- Developed client-facing websites, translating business requirements into functional digital experiences.
-Areas of interest
-- Mobile application engineering
-- Backend systems and API development
-- Python and applied machine learning
-- Open-source software and developer tooling
-Technologies
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,postgres,git,github,kotlin,tensorflow,linux&theme=light" alt="Python, JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, Git, GitHub, Kotlin, TensorFlow and Linux" />
-</div><br/>
-<img src="./assets/rule.svg" width="100%" alt="" />
+
+<br>
+
+<h3 align="left">About</h3>
+
+<p align="left">
+Computer Science and Engineering student interested in
+understanding how software works beneath the surface,
+from databases and algorithms to application architecture.
+</p>
+
+<h3 align="left">Interests</h3>
+
+<ul>
+  <li>Backend Engineering</li>
+  <li>Database Design and Data Modelling</li>
+  <li>System Design and Architecture</li>
+  <li>Distributed Systems</li>
+  <li>Computer Networks</li>
+  <li>Algorithms and Problem Solving</li>
+  <li>Open Source Development</li>
+</ul>
+
+<h3 align="left">Tools & Technologies</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,kotlin&theme=light" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,react&theme=light" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,tensorflow,pytorch&theme=light" />
+</p>
+
+<br>
+
+<hr>
+
+<p align="center">
+  <sub>Learning by building.</sub>
+</p>
